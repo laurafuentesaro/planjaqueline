@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Antiinflamatorio Personalizado - 50 años</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --black: #000000;
+            --white: #ffffff;
+            --gray-1: #fafafa;
+            --gray-2: #f5f5f5;
+            --gray-3: #eeeeee;
+            --gray-4: #e5e5e5;
+            --gray-5: #d4d4d4;
+            --gray-6: #a3a3a3;
+            --gray-7: #737373;
+            --gray-8: #525252;
+            --gray-9: #404040;
+            --gray-10: #262626;
+            --gray-11: #171717;
+            --gray-12: #0a0a0a;
+            
+            --blue: #0070f3;
+            --purple: #7c3aed;
+            --purple-light: #a78bfa;
+            --green: #0cce6b;
+            --orange: #ff6a00;
+            --red: #ff0000;
+            --pink: #ec4899;
+            
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.12);
+            --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.12);
+            
+            --radius-sm: 6px;
+            --radius-md: 8px;
+            --radius-lg: 12px;
+            --radius-xl: 16px;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+            font-size: 14px;
+            line-height: 1.5;
+            color: var(--gray-11);
+            background-color: var(--white);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 24px;
+        }
+        
+        /* Header */
+        .header {
+            text-align: center;
+            margin-bottom: 48px;
+            padding: 48px 0;
+            border-bottom: 1px solid var(--gray-3);
+        }
+        
+        h1 {
+            font-size: 48px;
+            font-weight: 800;
+            letter-spacing: -0.04em;
+            margin-bottom: 16px;
+            background: linear-gradient(to right, var(--purple) 0%, var(--pink) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            font-size: 20px;
+            font-weight: 400;
+            color: var(--gray-7);
+            letter-spacing: -0.02em;
+        }
+
+        /* Profile Box */
+        .profile-box {
+            background: linear-gradient(135deg, var(--purple-light) 0%, var(--pink) 100%);
+            border-radius: var(--radius-xl);
+            padding: 32px;
+            margin-bottom: 48px;
+            color: var(--white);
+        }
+
+        .profile-title {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .profile-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+        }
+
+        .profile-item {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 16px;
+            border-radius: var(--radius-md);
+            backdrop-filter: blur(10px);
+        }
+
+        .profile-label {
+            font-size: 12px;
+            opacity: 0.9;
+            margin-bottom: 4px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .profile-value {
+            font-size: 18px;
+            font-weight: 600;
+        }
+        
+        /* Stats Bar */
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin-bottom: 48px;
+        }
+        
+        .stat-card {
+            background: var(--gray-1);
+            border: 1px solid var(--gray-3);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            text-align: center;
+            transition: all 0.2s ease;
+        }
+        
+        .stat-card:hover {
+            border-color: var(--purple-light);
+            transform: translateY(-1px);
+        }
+        
+        .stat-number {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--purple);
+            margin-bottom: 4px;
+        }
+        
+        .stat-label {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--gray-7);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* Alert Box */
+        .alert-box {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border-left: 4px solid var(--orange);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            margin-bottom: 48px;
+        }
+
+        .alert-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--gray-11);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .alert-icon {
+            font-size: 24px;
+        }
+
+        .alert-box ul {
+            margin-left: 20px;
+            color: var(--gray-9);
+        }
+
+        .alert-box li {
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+        
+        /* Day Cards Grid */
+        .week-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+            gap: 24px;
+            margin-bottom: 48px;
+        }
+        
+        .day-card {
+            background: var(--white);
+            border: 1px solid var(--gray-3);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: all 0.2s ease;
+            position: relative;
+        }
+        
+        .day-card:hover {
+            border-color: var(--purple-light);
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+        
+        .day-header {
+            background: linear-gradient(135deg, var(--purple) 0%, var(--purple-light) 100%);
+            color: var(--white);
+            padding: 16px 20px;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: -0.01em;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .calories-badge {
+            background: var(--white);
+            color: var(--purple);
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        
+        .day-content {
+            padding: 24px;
+        }
+        
+        /* Meals */
+        .meal {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--gray-3);
+        }
+        
+        .meal:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        
+        .meal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+        
+        .meal-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--purple);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        
+        .meal-time {
+            font-size: 12px;
+            color: var(--gray-6);
+            font-weight: 500;
+        }
+        
+        .meal-foods {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        
+        .food-item {
+            font-size: 14px;
+            color: var(--gray-9);
+            padding-left: 16px;
+            position: relative;
+            line-height: 1.6;
+        }
+        
+        .food-item:before {
+            content: "•";
+            position: absolute;
+            left: 4px;
+            color: var(--purple-light);
+            font-weight: bold;
+        }
+
+        /* Section Styles */
+        .section-title {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 32px;
+            text-align: center;
+            color: var(--gray-11);
+        }
+
+        /* Tips Section */
+        .tips-section {
+            margin-bottom: 48px;
+        }
+
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .tip-card {
+            background: var(--white);
+            border: 1px solid var(--gray-3);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            transition: all 0.2s ease;
+        }
+
+        .tip-card:hover {
+            border-color: var(--purple-light);
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+
+        .tip-icon {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .tip-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--gray-11);
+        }
+
+        .tip-text {
+            font-size: 14px;
+            color: var(--gray-7);
+            line-height: 1.6;
+        }
+
+        /* Shopping Section */
+        .shopping-section {
+            margin-bottom: 48px;
+        }
+
+        .shopping-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+
+        .shopping-card {
+            background: var(--white);
+            border: 1px solid var(--gray-3);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+        }
+
+        .shopping-header {
+            background: var(--gray-1);
+            padding: 16px 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-bottom: 1px solid var(--gray-3);
+        }
+
+        .shopping-icon {
+            font-size: 24px;
+        }
+
+        .shopping-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--gray-11);
+        }
+
+        .shopping-list {
+            padding: 20px;
+        }
+
+        .shopping-item {
+            padding: 8px 0;
+            font-size: 14px;
+            color: var(--gray-9);
+            border-bottom: 1px dashed var(--gray-3);
+        }
+
+        .shopping-item:last-child {
+            border-bottom: none;
+        }
+
+        .shopping-notes {
+            background: var(--gray-1);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+        }
+
+        .notes-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: var(--gray-11);
+        }
+
+        .notes-list {
+            margin-left: 20px;
+        }
+
+        .notes-list li {
+            margin-bottom: 8px;
+            color: var(--gray-9);
+            line-height: 1.6;
+        }
+
+        /* Supplements Section */
+        .supplements-section {
+            background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+            border-radius: var(--radius-xl);
+            padding: 32px;
+            margin-bottom: 48px;
+        }
+
+        .supplements-title {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--gray-11);
+        }
+
+        .supplements-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 16px;
+        }
+
+        .supplement-item {
+            background: var(--white);
+            padding: 16px;
+            border-radius: var(--radius-md);
+            border-left: 4px solid var(--blue);
+        }
+
+        .supplement-name {
+            font-weight: 600;
+            margin-bottom: 4px;
+            color: var(--gray-11);
+        }
+
+        .supplement-dose {
+            font-size: 13px;
+            color: var(--gray-7);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>Plan Antiinflamatorio Personalizado</h1>
+            <p class="subtitle">Plan Antiinflamatorio · Menopausia · Hipertensión · Colon Irritable</p>
+        </div>
+
+        <!-- Profile Box -->
+        <div class="profile-box">
+            <div class="profile-title">👤 Perfil de Salud</div>
+            <div class="profile-grid">
+                <div class="profile-item">
+                    <div class="profile-label">Edad</div>
+                    <div class="profile-value">50 años</div>
+                </div>
+                <div class="profile-item">
+                    <div class="profile-label">Peso Actual</div>
+                    <div class="profile-value">72 kg</div>
+                </div>
+                <div class="profile-item">
+                    <div class="profile-label">Altura</div>
+                    <div class="profile-value">160 cm</div>
+                </div>
+                <div class="profile-item">
+                    <div class="profile-label">IMC</div>
+                    <div class="profile-value">28.1</div>
+                </div>
+                <div class="profile-item">
+                    <div class="profile-label">Actividad</div>
+                    <div class="profile-value">Pilates 2x/semana</div>
+                </div>
+                <div class="profile-item">
+                    <div class="profile-label">Profesión</div>
+                    <div class="profile-value">Arquitecta</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Alert Box - Consideraciones Especiales -->
+        <div class="alert-box">
+            <h3 class="alert-title">
+                <span class="alert-icon">⚕️</span>
+                Consideraciones Médicas Importantes
+            </h3>
+            <ul>
+                <li><strong>Hipertensión:</strong> Plan bajo en sodio, rico en potasio y magnesio</li>
+                <li><strong>Colon Irritable:</strong> Sin tomate, sin legumbres, cocción suave de vegetales</li>
+                <li><strong>Menopausia:</strong> Alimentos ricos en fitoestrógenos, calcio y vitamina D</li>
+                <li><strong>Colecistectomizada:</strong> Grasas saludables en porciones controladas</li>
+                <li><strong>Ansiedad/Antojos:</strong> Proteína en cada comida, grasas saludables, snacks estratégicos</li>
+                <li><strong>Peso objetivo:</strong> Reducción gradual de 500-600g por semana (6-8 kg en 3 meses)</li>
+            </ul>
+        </div>
+
+        <!-- Stats Bar -->
+        <div class="stats-bar">
+            <div class="stat-card">
+                <div class="stat-number">1200-1280</div>
+                <div class="stat-label">Calorías Diarias</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">90-100g</div>
+                <div class="stat-label">Proteína</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">70-80g</div>
+                <div class="stat-label">Grasas Saludables</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">< 20g</div>
+                <div class="stat-label">Carbohidratos</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">2.5L</div>
+                <div class="stat-label">Agua Diaria</div>
+            </div>
+        </div>
+
+        <!-- Suplementación Actual -->
+        <div class="supplements-section">
+            <div class="supplements-title">💊 Tu Suplementación Actual (Mantener)</div>
+            <div class="supplements-grid">
+                <div class="supplement-item">
+                    <div class="supplement-name">Treonato de Magnesio</div>
+                    <div class="supplement-dose">2 cápsulas por la noche</div>
+                </div>
+                <div class="supplement-item">
+                    <div class="supplement-name">Melatonina</div>
+                    <div class="supplement-dose">10 mg antes de dormir</div>
+                </div>
+                <div class="supplement-item">
+                    <div class="supplement-name">Omega 3</div>
+                    <div class="supplement-dose">2 comprimidos con almuerzo</div>
+                </div>
+                <div class="supplement-item">
+                    <div class="supplement-name">Vitamina D</div>
+                    <div class="supplement-dose">Según prescripción médica</div>
+                </div>
+                <div class="supplement-item">
+                    <div class="supplement-name">Telmosartan + Hidroclorotiazida</div>
+                    <div class="supplement-dose">Según prescripción (hipertensión)</div>
+                </div>
+                <div class="supplement-item">
+                    <div class="supplement-name">Zinner (si necesario)</div>
+                    <div class="supplement-dose">Media pastilla en momentos de ansiedad</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Week Grid -->
+        <h2 class="section-title">📅 Plan Semanal de Comidas</h2>
+        
+        <!-- Opciones de Desayuno -->
+        <div class="alert-box" style="background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%); border-left: 4px solid var(--orange); margin-bottom: 32px;">
+            <h3 class="alert-title">
+                <span class="alert-icon">🍳</span>
+                Opciones Variadas de Desayuno (Elegir 1 por día)
+            </h3>
+            <ul>
+                <li><strong>Opción 1:</strong> 1-2 huevos revueltos + 1/4 palta (40g) + hojas verdes sin límite</li>
+                <li><strong>Opción 2:</strong> 1-2 huevos duros + 50g jamón crudo + 30g queso sin lactosa + hojas verdes</li>
+                <li><strong>Opción 3:</strong> 1-2 muffins de huevo (huevos horneados con espinaca y queso) + 50g jamón</li>
+                <li><strong>Opción 4:</strong> Omelette 1-2 huevos con espinaca + 30g queso sin lactosa + hojas verdes</li>
+                <li><strong>Opción 5:</strong> 1 rebanada pan de almendras + 1/4 palta + 1-2 huevos revueltos</li>
+                <li><strong>Opción 6:</strong> Yogur griego (200g) + frutos secos (10 almendras + 5 nueces) + canela + semillas de chía</li>
+                <li><strong>Opción 7:</strong> 1-2 huevos + espinaca salteada + 1 cda semillas + café</li>
+                <li><strong>Opción 8:</strong> 1 feta jamón crudo + 1/4 palta + 5 nueces + té verde</li>
+            </ul>
+            <p style="margin-top: 16px; font-style: italic; color: var(--gray-8);"><strong>Nota importante:</strong> Preferir siempre desayunos ricos en proteína y grasas saludables. Evitar opciones dulces.</p>
+        </div>
+        
+        <div class="week-grid">
+            <!-- Lunes -->
+            <div class="day-card">
+                <div class="day-header">
+                    <span>LUNES</span>
+                    <span class="calories-badge">1200 cal</span>
+                </div>
+                <div class="day-content">
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🌅 Desayuno</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">2 huevos revueltos</div>
+                            <div class="food-item">1/4 palta (40g)</div>
+                            <div class="food-item">Té verde o café sin azúcar</div>
+                            <div class="food-item"><em>Alt: 2 fetas jamón crudo + 30g queso sin lactosa / Yogur griego + frutos rojos + 5 nueces</em></div>
+                        </div>
+                    </div>
+                    
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🍽 Almuerzo</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">Mix de verdes (rúcula, lechuga)</div>
+                            <div class="food-item">Pollo grillado (150g)</div>
+                            <div class="food-item">Brócoli y zapallitos salteados</div>
+                            <div class="food-item">1 cda aceite oliva + semillas</div>
+                            <div class="food-item"><em>Alt: 150g carne magra o 100g atún + 1 huevo</em></div>
+                        </div>
+                    </div>
+                    
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🌙 Cena</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">Mix de verdes con vinagreta</div>
+                            <div class="food-item">Pollo al horno (120g)</div>
+                            <div class="food-item">Berenjenas y morrones asados</div>
+                            <div class="food-item">1 cda aceite oliva</div>
+                            <div class="food-item"><em>Veg: 2 huevos + 30g queso sin lactosa</em></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Martes -->
+            <div class="day-card">
+                <div class="day-header">
+                    <span>MARTES</span>
+                    <span class="calories-badge">1250 cal</span>
+                </div>
+                <div class="day-content">
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🌅 Desayuno</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">Omelette de espinaca (2 huevos)</div>
+                            <div class="food-item">1 cda queso ricota sin lactosa</div>
+                            <div class="food-item">Infusión de hibisco o té</div>
+                            <div class="food-item"><em>Rápido: 2 huevos duros + 5 nueces / Yogur griego sin azúcar + 1/4 taza frutos rojos + 5 nueces</em></div>
+                        </div>
+                    </div>
+                    
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🍽 Almuerzo</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">Mix de hojas verdes</div>
+                            <div class="food-item">Atún al natural (100g)</div>
+                            <div class="food-item">1/4 palta + pepino</div>
+                            <div class="food-item">Apio + semillas</div>
+                            <div class="food-item"><em>Alt: 150g pollo desmenuzado o 2 huevos duros</em></div>
+                        </div>
+                    </div>
+                    
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🌙 Cena</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">Ensalada de rúcula y albahaca</div>
+                            <div class="food-item">Carne magra (150g)</div>
+                            <div class="food-item">Brócoli al vapor con limón</div>
+                            <div class="food-item">1 cda aceite oliva</div>
+                            <div class="food-item"><em>Alt: Espinacas salteadas, zapallitos o espárragos</em></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Miércoles -->
+            <div class="day-card">
+                <div class="day-header">
+                    <span>MIÉRCOLES</span>
+                    <span class="calories-badge">1180 cal</span>
+                </div>
+                <div class="day-content">
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🌅 Desayuno</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">2 huevos duros</div>
+                            <div class="food-item">1 cda semillas de girasol</div>
+                            <div class="food-item">Café o mate sin azúcar</div>
+                            <div class="food-item"><em>Var: 2 huevos revueltos sobre espinaca / 1 rebanada pan de almendras + queso crema + jamón</em></div>
+                        </div>
+                    </div>
+                    
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🍽 Almuerzo</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">Mix de lechugas variadas</div>
+                            <div class="food-item">Pollo al horno (150g)</div>
+                            <div class="food-item">Zanahoria rallada (1/2 taza)</div>
+                            <div class="food-item">Repollo colorado + vinagreta</div>
+                            <div class="food-item"><em>Simple: Pollo a la plancha con orégano y limón</em></div>
+                        </div>
+                    </div>
+                    
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🌙 Cena</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">Ensalada verde grande</div>
+                            <div class="food-item">Tortilla de acelga (2 huevos)</div>
+                            <div class="food-item">Zucchini salteado</div>
+                            <div class="food-item">1 cda semillas de calabaza</div>
+                            <div class="food-item"><em>Alt: Acelga por espinaca o kale</em></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Jueves -->
+            <div class="day-card">
+                <div class="day-header">
+                    <span>JUEVES</span>
+                    <span class="calories-badge">1230 cal</span>
+                </div>
+                <div class="day-content">
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🌅 Desayuno</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">1 feta jamón crudo</div>
+                            <div class="food-item">1/4 palta (40g)</div>
+                            <div class="food-item">5 nueces</div>
+                            <div class="food-item">Té verde</div>
+                            <div class="food-item"><em>Alt: 2 huevos revueltos con espinaca / Pan de almendras tostado + 1/4 palta + huevo duro</em></div>
+                        </div>
+                    </div>
+                    
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🍽 Almuerzo</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">Mix abundante de verdes</div>
+                            <div class="food-item">Carne magra (130g)</div>
+                            <div class="food-item">Brócoli al vapor</div>
+                            <div class="food-item">Pepino + aceite oliva</div>
+                            <div class="food-item"><em>Alt: 130g pollo a la plancha</em></div>
+                        </div>
+                    </div>
+                    
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🌙 Cena</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">Ensalada de espinaca cruda</div>
+                            <div class="food-item">Pollo especiado (150g)</div>
+                            <div class="food-item">Calabacín grillado</div>
+                            <div class="food-item">1 cda semillas mixtas</div>
+                            <div class="food-item"><em>Alt: Berenjenas o zapallitos al horno</em></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Viernes -->
+            <div class="day-card">
+                <div class="day-header">
+                    <span>VIERNES</span>
+                    <span class="calories-badge">1200 cal</span>
+                </div>
+                <div class="day-content">
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🌅 Desayuno</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">2 huevos + espinaca</div>
+                            <div class="food-item">1 cda semillas de chía</div>
+                            <div class="food-item">Café sin azúcar</div>
+                            <div class="food-item"><em>Alt: Semillas de chía por 10 almendras</em></div>
+                        </div>
+                    </div>
+                    
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🍽 Almuerzo</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">Mix de verdes con albahaca</div>
+                            <div class="food-item">Carne salteada (150g)</div>
+                            <div class="food-item">Puerro y cebolla</div>
+                            <div class="food-item">Morrón + aceite + soja</div>
+                            <div class="food-item"><em>Wok: Agregar brotes de soja y jengibre</em></div>
+                        </div>
+                    </div>
+                    
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🌙 Cena</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">Ensalada de rúcula</div>
+                            <div class="food-item">Pollo con limón (120g)</div>
+                            <div class="food-item">Brócoli y coliflor</div>
+                            <div class="food-item">1 cda aceite oliva</div>
+                            <div class="food-item"><em>Alt: 120g carne magra al limón</em></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sábado -->
+            <div class="day-card">
+                <div class="day-header">
+                    <span>SÁBADO</span>
+                    <span class="calories-badge">1280 cal</span>
+                </div>
+                <div class="day-content">
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🌅 Desayuno</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">2 huevos revueltos</div>
+                            <div class="food-item">12 almendras</div>
+                            <div class="food-item">Mate o té verde</div>
+                            <div class="food-item"><em>Finde: Omelette + 30g queso sin lactosa</em></div>
+                        </div>
+                    </div>
+                    
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🍽 Almuerzo</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">Mix de hojas verdes</div>
+                            <div class="food-item">Pollo especiado (150g)</div>
+                            <div class="food-item">Berenjena en cubos</div>
+                            <div class="food-item">Boniato (80g) + aceite</div>
+                            <div class="food-item"><em>Keto: Sin boniato, más vegetales</em></div>
+                        </div>
+                    </div>
+                    
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🌙 Cena</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">Ensalada completa</div>
+                            <div class="food-item">Atún (100g) + 1/4 palta</div>
+                            <div class="food-item">Pepino</div>
+                            <div class="food-item">1 cda semillas + vinagreta</div>
+                            <div class="food-item"><em>Rápido: Ensalada + 2 huevos duros</em></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Domingo -->
+            <div class="day-card">
+                <div class="day-header">
+                    <span>DOMINGO</span>
+                    <span class="calories-badge">1220 cal</span>
+                </div>
+                <div class="day-content">
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🌅 Desayuno</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">Omelette de espinaca (2 huevos)</div>
+                            <div class="food-item">30g queso sin lactosa</div>
+                            <div class="food-item">Café o infusión</div>
+                            <div class="food-item"><em>Domingo: Agregar 1/4 palta / Yogur griego + 5 almendras</em></div>
+                        </div>
+                    </div>
+                    
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🍽 Almuerzo</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">Mix grande de verdes</div>
+                            <div class="food-item">Carne a la plancha (150g)</div>
+                            <div class="food-item">Calabaza (80g)</div>
+                            <div class="food-item">Repollo + aceite oliva</div>
+                            <div class="food-item"><em>Dom especial: 150g carne magra a elección</em></div>
+                        </div>
+                    </div>
+                    
+                    <div class="meal">
+                        <div class="meal-header">
+                            <div class="meal-name">🌙 Cena</div>
+                        </div>
+                        <div class="meal-foods">
+                            <div class="food-item">Hojas verdes abundantes</div>
+                            <div class="food-item">Carne magra especiada (120g)</div>
+                            <div class="food-item">Espinaca y acelga</div>
+                            <div class="food-item">1 cda semillas mixtas</div>
+                            <div class="food-item"><em>Simple: Pollo a la plancha + especias</em></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sistema de Construcción de Comidas -->
+        <section style="background: var(--gray-1); border: 1px solid var(--gray-3); border-radius: var(--radius-xl); padding: 48px; margin-bottom: 48px;">
+            <h2 class="section-title">Sistema de Construcción de Comidas</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px;">
+                <div style="background: var(--white); border: 1px solid var(--gray-3); border-radius: var(--radius-lg); padding: 24px; text-align: center; transition: all 0.2s ease;">
+                    <div style="width: 40px; height: 40px; background: var(--purple); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px; margin: 0 auto 16px;">1</div>
+                    <h3 style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--gray-8); margin-bottom: 12px;">Base Verde</h3>
+                    <div style="font-size: 13px; color: var(--gray-7); line-height: 1.8;">
+                        Mix de verdes ilimitado<br>
+                        + 1 cda vinagreta<br>
+                        + 1 cda semillas<br>
+                        <strong>Sin restricción</strong>
+                    </div>
+                </div>
+                
+                <div style="background: var(--white); border: 1px solid var(--gray-3); border-radius: var(--radius-lg); padding: 24px; text-align: center; transition: all 0.2s ease;">
+                    <div style="width: 40px; height: 40px; background: var(--purple); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px; margin: 0 auto 16px;">2</div>
+                    <h3 style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--gray-8); margin-bottom: 12px;">Proteína</h3>
+                    <div style="font-size: 13px; color: var(--gray-7); line-height: 1.8;">
+                        Pollo/Carne: <strong>120-150g</strong><br>
+                        Pescado: <strong>100-120g</strong><br>
+                        Huevos: <strong>2 unidades</strong><br>
+                        Atún: <strong>100g</strong>
+                    </div>
+                </div>
+                
+                <div style="background: var(--white); border: 1px solid var(--gray-3); border-radius: var(--radius-lg); padding: 24px; text-align: center; transition: all 0.2s ease;">
+                    <div style="width: 40px; height: 40px; background: var(--purple); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px; margin: 0 auto 16px;">3</div>
+                    <h3 style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--gray-8); margin-bottom: 12px;">Vegetales Cetogénicos</h3>
+                    <div style="font-size: 13px; color: var(--gray-7); line-height: 1.8;">
+                        Brócoli, Espinaca<br>
+                        Zapallitos, Zucchinis<br>
+                        Berenjenas, Acelga<br>
+                        Espárragos, Rúcula<br>
+                        <strong>Sin límite</strong>
+                    </div>
+                </div>
+                
+                <div style="background: var(--white); border: 1px solid var(--gray-3); border-radius: var(--radius-lg); padding: 24px; text-align: center; transition: all 0.2s ease;">
+                    <div style="width: 40px; height: 40px; background: var(--purple); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px; margin: 0 auto 16px;">4</div>
+                    <h3 style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--gray-8); margin-bottom: 12px;">Grasas Saludables</h3>
+                    <div style="font-size: 13px; color: var(--gray-7); line-height: 1.8;">
+                        Aceite oliva: <strong>1 cda</strong><br>
+                        Palta: <strong>1/4 (40g)</strong><br>
+                        Frutos secos: <strong>20-25g</strong><br>
+                        Semillas: <strong>1 cda</strong>
+                    </div>
+                </div>
+                
+                <div style="background: var(--white); border: 1px solid var(--gray-3); border-radius: var(--radius-lg); padding: 24px; text-align: center; transition: all 0.2s ease;">
+                    <div style="width: 40px; height: 40px; background: var(--orange); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px; margin: 0 auto 16px;">5</div>
+                    <h3 style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--gray-8); margin-bottom: 12px;">Vegetales Moderados</h3>
+                    <div style="font-size: 13px; color: var(--gray-7); line-height: 1.8;">
+                        Zanahoria: <strong>&lt; 80g</strong><br>
+                        Calabaza: <strong>&lt; 80g</strong><br>
+                        Boniato: <strong>&lt; 80g</strong><br>
+                        <strong style="color: var(--orange);">Máximo 1 vez/día</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Alert Box - Protocolo -->
+        <div class="alert-box">
+            <h3 class="alert-title">
+                <span class="alert-icon">⚠️</span>
+                Protocolo Especial para Colon Irritable e Hipertensión
+            </h3>
+            <ul>
+                <li><strong>EVITAR:</strong> Tomate, legumbres, picantes, café en exceso, edulcorantes artificiales</li>
+                <li><strong>Cocción suave:</strong> Vapor, hervido, horno. Evitar frituras</li>
+                <li><strong>Bajo sodio:</strong> Máximo 1500mg/día (usar sal marina con moderación)</li>
+                <li><strong>Masticar 30 veces:</strong> Fundamental para colon irritable</li>
+                <li><strong>Última comida 20:00:</strong> Si es posible. Ayuno nocturno de 12-14 horas</li>
+                <li><strong>Hidratación:</strong> 2.5L agua/día (fundamental para hipertensión)</li>
+                <li><strong>Antojos de harinas:</strong> Tomar té de canela + 5 almendras cuando aparezcan</li>
+                <li><strong>Antes de Pilates:</strong> Tomar agua con limón + 3 almendras</li>
+            </ul>
+        </div>
+
+        <!-- Tips Section -->
+        <section class="tips-section">
+            <h2 class="section-title">✨ Principios de Éxito para tu Perfil</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">🥗</div>
+                    <h3 class="tip-title">Entrada Verde Siempre</h3>
+                    <p class="tip-text">Comenzar cada almuerzo y cena con hojas verdes sin límite. Aumenta saciedad y mejora digestión.</p>
+                </div>
+                
+                <div class="tip-card">
+                    <div class="tip-icon">💧</div>
+                    <h3 class="tip-title">Hidratación Constante</h3>
+                    <p class="tip-text">2.5L diarios. Fundamental para hipertensión y función renal. Infusiones de hibisco ayudan con la presión.</p>
+                </div>
+                
+                <div class="tip-card">
+                    <div class="tip-icon">⏱</div>
+                    <h3 class="tip-title">Ayuno 12-14h</h3>
+                    <p class="tip-text">Última comida 20:00 si es posible. Desayuno 8:00-10:00. Reduce inflamación y mejora metabolismo en menopausia.</p>
+                </div>
+                
+                <div class="tip-card">
+                    <div class="tip-icon">🧘‍♀️</div>
+                    <h3 class="tip-title">Manejo de Ansiedad</h3>
+                    <p class="tip-text">Té de canela + 5 almendras cuando sientas ansiedad. Masajes con aceites esenciales por la noche.</p>
+                </div>
+                
+                <div class="tip-card">
+                    <div class="tip-icon">🚫</div>
+                    <h3 class="tip-title">Eliminar Totalmente</h3>
+                    <p class="tip-text">Harinas, azúcar, tomate, legumbres, arroz, papa, procesados. Sin excepciones las primeras 4 semanas.</p>
+                </div>
+                
+                <div class="tip-card">
+                    <div class="tip-icon">🥑</div>
+                    <h3 class="tip-title">Grasas Saludables</h3>
+                    <p class="tip-text">Palta, aceite de oliva, frutos secos en porciones controladas. Esenciales para hormonas en menopausia.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">🐟</div>
+                    <h3 class="tip-title">Omega-3 Regular</h3>
+                    <p class="tip-text">Pescados grasos 2-3 veces/semana + suplemento. Antiinflamatorio y protector cardiovascular.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">🌙</div>
+                    <h3 class="tip-title">Dormir Bien</h3>
+                    <p class="tip-text">Mantén tu rutina de magnesio y melatonina. Dormir 7-8h es fundamental para bajar de peso.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">🧂</div>
+                    <h3 class="tip-title">Control de Sodio</h3>
+                    <p class="tip-text">Máximo 1500mg/día. Usar sal marina con moderación. Evitar productos enlatados con mucho sodio.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">🍴</div>
+                    <h3 class="tip-title">Masticación Consciente</h3>
+                    <p class="tip-text">30 veces cada bocado. Fundamental para colon irritable. Come sin distracciones.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">📱</div>
+                    <h3 class="tip-title">Sin Gaseosas</h3>
+                    <p class="tip-text">Eliminar Tónica y Pepsi completamente. Reemplazar por agua con limón o infusiones.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">💊</div>
+                    <h3 class="tip-title">Suplementación</h3>
+                    <p class="tip-text">Mantener magnesio, omega-3 y vitamina D. Evaluar suplementación hormonal con ginecólogo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shopping List Section -->
+        <section class="shopping-section">
+            <h2 class="section-title">🛒 Lista de Compras Semanal</h2>
+            <div class="shopping-grid">
+                <div class="shopping-card">
+                    <div class="shopping-header">
+                        <span class="shopping-icon">🥩</span>
+                        <h3 class="shopping-title">Proteínas</h3>
+                    </div>
+                    <div class="shopping-list">
+                        <div class="shopping-item">□ Pechugas de pollo (1.2 kg)</div>
+                        <div class="shopping-item">□ Pechuga de pavo (300g)</div>
+                        <div class="shopping-item">□ Carne magra cuadril/lomo (800g)</div>
+                        <div class="shopping-item">□ Lomo de cerdo magro (300g)</div>
+                        <div class="shopping-item">□ Salmón fresco (400g)</div>
+                        <div class="shopping-item">□ Merluza/corvina (400g)</div>
+                        <div class="shopping-item">□ Atún al natural bajo sodio (2 latas)</div>
+                        <div class="shopping-item">□ Huevos (18 unidades)</div>
+                        <div class="shopping-item">□ Jamón crudo natural bajo sodio (150g)</div>
+                    </div>
+                </div>
+                
+                <div class="shopping-card">
+                    <div class="shopping-header">
+                        <span class="shopping-icon">🥬</span>
+                        <h3 class="shopping-title">Vegetales Frescos</h3>
+                    </div>
+                    <div class="shopping-list">
+                        <div class="shopping-item">□ Mix de lechugas (4 bolsas)</div>
+                        <div class="shopping-item">□ Rúcula (3 atados)</div>
+                        <div class="shopping-item">□ Espinaca fresca (4 atados)</div>
+                        <div class="shopping-item">□ Acelga (2 atados)</div>
+                        <div class="shopping-item">□ Brócoli (3 unidades grandes)</div>
+                        <div class="shopping-item">□ Coliflor (2 unidades)</div>
+                        <div class="shopping-item">□ Zucchini (5 unidades)</div>
+                        <div class="shopping-item">□ Zapallitos (5 unidades)</div>
+                        <div class="shopping-item">□ Berenjenas (3 unidades)</div>
+                        <div class="shopping-item">□ Morrones (3 rojos, 2 amarillos)</div>
+                        <div class="shopping-item">□ Pepinos (4 unidades)</div>
+                        <div class="shopping-item">□ Apio (2 atados)</div>
+                        <div class="shopping-item">□ Espárragos (2 atados)</div>
+                        <div class="shopping-item">□ Champiñones (300g)</div>
+                        <div class="shopping-item">□ Puerro (2 unidades)</div>
+                        <div class="shopping-item">□ Cebolla de verdeo (2 atados)</div>
+                        <div class="shopping-item">□ Repollo colorado (1 unidad)</div>
+                        <div class="shopping-item">□ Repollo blanco (1 unidad)</div>
+                        <div class="shopping-item">□ Calabaza (1/2 unidad)</div>
+                    </div>
+                </div>
+                
+                <div class="shopping-card">
+                    <div class="shopping-header">
+                        <span class="shopping-icon">🥑</span>
+                        <h3 class="shopping-title">Grasas Saludables</h3>
+                    </div>
+                    <div class="shopping-list">
+                        <div class="shopping-item">□ Paltas (4 unidades)</div>
+                        <div class="shopping-item">□ Aceite de oliva extra virgen (500ml)</div>
+                        <div class="shopping-item">□ Aceite de coco virgen (opcional)</div>
+                        <div class="shopping-item">□ Mantequilla de almendras natural (sin azúcar) (200g)</div>
+                        <div class="shopping-item">□ Mantequilla de maní natural (sin azúcar ni aceites) (200g)</div>
+                    </div>
+                </div>
+
+                <div class="shopping-card">
+                    <div class="shopping-header">
+                        <span class="shopping-icon">🧀</span>
+                        <h3 class="shopping-title">Lácteos Sin Lactosa</h3>
+                    </div>
+                    <div class="shopping-list">
+                        <div class="shopping-item">□ Yogur griego sin azúcar (1kg)</div>
+                        <div class="shopping-item">□ Queso ricota sin lactosa (250g)</div>
+                        <div class="shopping-item">□ Queso crema sin lactosa (150g)</div>
+                        <div class="shopping-item">□ Queso rallado sin lactosa (100g)</div>
+                    </div>
+                </div>
+                
+                <div class="shopping-card">
+                    <div class="shopping-header">
+                        <span class="shopping-icon">🌰</span>
+                        <h3 class="shopping-title">Frutos Secos y Semillas</h3>
+                    </div>
+                    <div class="shopping-list">
+                        <div class="shopping-item">□ Almendras crudas (300g)</div>
+                        <div class="shopping-item">□ Nueces (200g)</div>
+                        <div class="shopping-item">□ Semillas de girasol (100g)</div>
+                        <div class="shopping-item">□ Semillas de calabaza (100g)</div>
+                        <div class="shopping-item">□ Semillas de chía (100g)</div>
+                        <div class="shopping-item">□ Semillas de lino (100g)</div>
+                        <div class="shopping-item">□ Frutos rojos congelados (400g)</div>
+                    </div>
+                </div>
+                
+                <div class="shopping-card">
+                    <div class="shopping-header">
+                        <span class="shopping-icon">🥕</span>
+                        <h3 class="shopping-title">Vegetales Moderados y Otros</h3>
+                    </div>
+                    <div class="shopping-list">
+                        <div class="shopping-item">□ Zanahoria baby (500g)</div>
+                        <div class="shopping-item">□ Boniato pequeño (2 unidades)</div>
+                        <div class="shopping-item">□ Calabaza (ya incluida arriba)</div>
+                        <div class="shopping-item">□ Manzanas verdes (3 unidades - única fruta permitida)</div>
+                        <div class="shopping-item">□ Harina de almendras (250g - para pan y panqueques)</div>
+                    </div>
+                </div>
+                
+                <div class="shopping-card">
+                    <div class="shopping-header">
+                        <span class="shopping-icon">🧂</span>
+                        <h3 class="shopping-title">Condimentos y Otros</h3>
+                    </div>
+                    <div class="shopping-list">
+                        <div class="shopping-item">□ Sal marina (moderación)</div>
+                        <div class="shopping-item">□ Pimienta negra</div>
+                        <div class="shopping-item">□ Orégano seco</div>
+                        <div class="shopping-item">□ Romero fresco</div>
+                        <div class="shopping-item">□ Albahaca fresca</div>
+                        <div class="shopping-item">□ Perejil fresco</div>
+                        <div class="shopping-item">□ Menta fresca</div>
+                        <div class="shopping-item">□ Eneldo fresco</div>
+                        <div class="shopping-item">□ Cúrcuma en polvo</div>
+                        <div class="shopping-item">□ Comino</div>
+                        <div class="shopping-item">□ Pimentón dulce</div>
+                        <div class="shopping-item">□ Canela en rama y polvo</div>
+                        <div class="shopping-item">□ Nuez moscada</div>
+                        <div class="shopping-item">□ Cardamomo</div>
+                        <div class="shopping-item">□ Jengibre fresco (200g)</div>
+                        <div class="shopping-item">□ Limones (12 unidades)</div>
+                        <div class="shopping-item">□ Vinagre de manzana</div>
+                        <div class="shopping-item">□ Mostaza antigua</div>
+                        <div class="shopping-item">□ Stevia líquida o en polvo</div>
+                    </div>
+                </div>
+
+                <div class="shopping-card">
+                    <div class="shopping-header">
+                        <span class="shopping-icon">☕</span>
+                        <h3 class="shopping-title">Infusiones</h3>
+                    </div>
+                    <div class="shopping-list">
+                        <div class="shopping-item">□ Café (consumo moderado)</div>
+                        <div class="shopping-item">□ Té verde</div>
+                        <div class="shopping-item">□ Té verde matcha</div>
+                        <div class="shopping-item">□ Infusión de hibisco (para presión)</div>
+                        <div class="shopping-item">□ Té de canela</div>
+                        <div class="shopping-item">□ Infusión de jengibre</div>
+                        <div class="shopping-item">□ Té de menta</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="shopping-notes">
+                <h3 class="notes-title">📝 Notas Importantes de Compra</h3>
+                <ul class="notes-list">
+                    <li><strong>Las cantidades son para 1 persona por 7 días</strong></li>
+                    <li><strong>Bajo Sodio:</strong> Verificar etiquetas, elegir productos sin sal agregada</li>
+                    <li><strong>Sin Lactosa:</strong> Todos los lácteos deben ser sin lactosa o deslactosados</li>
+                    <li><strong>Pescados:</strong> Preferir frescos sobre congelados. Salmón salvaje si es posible</li>
+                    <li><strong>Atún:</strong> Solo al natural, bajo en sodio, bien drenado</li>
+                    <li><strong>Frutos secos:</strong> Comprar crudos y sin sal. Activar en agua si es posible</li>
+                    <li><strong>Vegetales:</strong> Lavar y guardar secos para mayor duración</li>
+                    <li><strong>Comprar en 2 tandas:</strong> Proteínas mitad de semana para mantener frescura</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Recomendaciones Adicionales -->
+        <div class="alert-box" style="background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%); border-left: 4px solid var(--blue);">
+            <h3 class="alert-title">
+                <span class="alert-icon">💡</span>
+                Recomendaciones Personalizadas para Tu Caso
+            </h3>
+            <ul>
+                <li><strong>Menopausia:</strong> El salmón (rico en omega-3) ayuda con sofocos y cambios de humor. Consumir 2-3 veces/semana</li>
+                <li><strong>Colecistectomizada:</strong> Grasas en porciones pequeñas y frecuentes (palta, aceite de oliva, frutos secos)</li>
+                <li><strong>Hipertensión:</strong> Infusión de hibisco 2 veces/día ha mostrado reducción de presión arterial</li>
+                <li><strong>Colon irritable:</strong> Vegetales cocidos al vapor o hervidos. Masticar 30 veces cada bocado</li>
+                <li><strong>Ansiedad:</strong> Magnesio (ya lo tomas) + omega-3 + ejercicios de respiración. Té de canela cuando aparezcan antojos</li>
+                <li><strong>Trabajo sedentario:</strong> Levantarte cada hora, caminar 5 minutos. Hidratación constante</li>
+                <li><strong>Pilates:</strong> Excelente para tu edad. Considera agregar 2 caminatas semanales de 30-40 minutos</li>
+                <li><strong>Familia:</strong> Cocinar para la familia igual, solo agregar harinas aparte para ellas</li>
+                <li><strong>Control médico:</strong> Controlar presión 2 veces/día (mañana y noche) primeras 2 semanas</li>
+                <li><strong>Ginecología:</strong> Seguir con estudios de suplementación hormonal. Puede ayudar mucho con el peso y síntomas</li>
+            </ul>
+        </div>
+
+        <!-- Progreso Esperado -->
+        <div class="alert-box" style="background: linear-gradient(135deg, #dcfce7 0%, #bbf7d0 100%); border-left: 4px solid var(--green);">
+            <h3 class="alert-title">
+                <span class="alert-icon">📊</span>
+                Progreso Esperado
+            </h3>
+            <ul>
+                <li><strong>Semana 1-2:</strong> Pérdida de 1-1.5 kg (principalmente líquidos y desinflamación)</li>
+                <li><strong>Semana 3-4:</strong> 0.5-0.7 kg/semana (grasa real). Más energía, mejor sueño</li>
+                <li><strong>Mes 2:</strong> 0.5-0.6 kg/semana. Reducción de antojos. Mejora de presión arterial</li>
+                <li><strong>Mes 3:</strong> 0.4-0.5 kg/semana. Peso más estable. Mejor composición corporal</li>
+                <li><strong>Meta 3 meses:</strong> 64-66 kg (pérdida de 6-8 kg de forma saludable)</li>
+                <li><strong>Beneficios adicionales:</strong> Mejor control de presión, menos síntomas de colon irritable, más energía, mejor estado de ánimo</li>
+            </ul>
+        </div>
+
+        <!-- Footer con Contacto -->
+        <div style="text-align: center; padding: 48px 0; border-top: 1px solid var(--gray-3); margin-top: 48px;">
+            <p style="font-size: 14px; color: var(--gray-7); margin-bottom: 8px;">
+                Plan nutricional personalizado diseñado específicamente para tu perfil de salud
+            </p>
+            <p style="font-size: 12px; color: var(--gray-6);">
+                Consulta con tu médico antes de iniciar cualquier cambio significativo en la dieta · Monitorear presión arterial regularmente
+            </p>
+        </div>
+    </div>
+</body>
+</html>
